@@ -7,7 +7,7 @@ export const site = {
   tagline: 'Services',
   region: 'Northern California',
   // Set this to the production domain once it is known (used for canonical URLs).
-  url: 'https://transitions.newtreecap.com',
+  url: 'https://senior.newtreecap.com',
   phoneTollFree: { label: '(855) 496-1910', href: 'tel:+18554961910' },
   phoneMobile: { label: '(707) 502-2191', href: 'tel:+17075022191' },
   // Families and general inquiries
