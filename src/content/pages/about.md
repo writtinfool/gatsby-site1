@@ -35,6 +35,6 @@ Every family's situation is different. Reach out for a complimentary, confidenti
 
 * **Phone (Toll-Free):** [(855) 496-1910](tel:8554961910)  
 * **Direct Mobile / Text:** [(707) 502-2191](tel:7075022191)  
-* **Email:** [transitions@newtreecap.com](mailto:transitions@newtreecap.com)
+* **Email:** [senior@newtreecap.com](mailto:senior@newtreecap.com)
 
 <div id="zoho-family-intake-form"></div>

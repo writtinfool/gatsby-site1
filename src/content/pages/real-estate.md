@@ -70,7 +70,7 @@ Whether you need fast cash for assisted living move-in fees or want to understan
 
 * **Phone (Toll-Free):** [(855) 496-1910](tel:8554961910)
 * **Direct Mobile / Text:** [(707) 502-2191](tel:7075022191)
-* **Email:** [transitions@newtreecap.com](mailto:transitions@newtreecap.com)
+* **Email:** [senior@newtreecap.com](mailto:senior@newtreecap.com)
 
 <!-- EMBEDDED ZOHO FORM CONTAINER: REAL ESTATE EVALUATION -->
 <div id="zoho-property-evaluation-form">
