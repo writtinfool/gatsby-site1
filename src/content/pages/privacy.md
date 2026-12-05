@@ -9,7 +9,7 @@ description: "How Newtree Senior Transition Services collects, uses, shares, and
 
 Newtree Senior Transition Services ("Newtree," "we," "us," or "our") helps seniors, families, and professional advisors in Northern California with senior living placement, real estate and liquidity solutions, and downsizing and relocation. Our work is personal, and we know you may be sharing sensitive information with us during a difficult time. This policy explains what information we collect, how we use it, who we share it with, and the choices and rights you have.
 
-This policy applies to transitions.newtreecap.com, our online forms, and the information you give us by phone, text, email, or in person.
+This policy applies to senior.newtreecap.com, our online forms, and the information you give us by phone, text, email, or in person.
 
 ---
 
@@ -138,4 +138,4 @@ Eureka, CA 95501
 
 - **Phone (Toll-Free):** [(855) 496-1910](tel:8554961910)
 - **Direct Mobile / Text:** [(707) 502-2191](tel:7075022191)
-- **Email:** [transitions@newtreecap.com](mailto:transitions@newtreecap.com)
+- **Email:** [senior@newtreecap.com](mailto:senior@newtreecap.com)
