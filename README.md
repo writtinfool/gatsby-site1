@@ -47,11 +47,11 @@ Connect to Git). Settings → Build:
 `wrangler.toml` must match the Worker's name in the dashboard. Every push or
 merge to `master` builds and deploys automatically.
 
-### Custom domain: senior.newtreecap.com
+### Custom domain: seniors.newtreecap.com
 
-The site is configured for `https://senior.newtreecap.com` (`url` in
+The site is configured for `https://seniors.newtreecap.com` (`url` in
 `src/config/site.ts` and `site` in `astro.config.mjs`). In Cloudflare →
 your Pages project → **Custom domains** → **Set up a domain**, enter
-`senior.newtreecap.com`. If newtreecap.com's DNS is on Cloudflare the
+`seniors.newtreecap.com`. If newtreecap.com's DNS is on Cloudflare the
 record is created for you; otherwise add a `CNAME` record named
-`senior` pointing to `<your-project>.pages.dev` at your DNS provider.
+`seniors` pointing to `<your-project>.pages.dev` at your DNS provider.
